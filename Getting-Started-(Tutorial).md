@@ -38,6 +38,7 @@ The filesystem in your project should look like this now
 ![image4](https://user-images.githubusercontent.com/8940604/162102974-64dfd444-6625-4842-8d1e-441b28b7ba41.png)
 ## Enable the plugin in your Project Settings
 You need to click on Project -> Project Settings -> Plugins
+
 ![image5](https://user-images.githubusercontent.com/8940604/162103000-ecb13e35-b0c8-485d-ab3b-155c1b6bfc17.png)
 
 ![image6](https://user-images.githubusercontent.com/8940604/162103019-d417e891-9be9-4994-889e-62f32876b73d.png)
@@ -58,16 +59,20 @@ For my example I made a simple scene tree that demos the 3D subtitle. The MeshIn
 
 ## Populate the exported settings in the AudioStreamPlayer with your preferences
 Here are the options available to you. Refer to the [SubtitleData-Node page](https://github.com/QueenOfSquiggles/godot-dynamic-subtitles/wiki/SubtitleData-Node#exported-properties) for more details on what each of these properties details
+
 ![image9](https://user-images.githubusercontent.com/8940604/162103152-af3f7bb2-6ea1-4c30-8a4b-94998e060698.png)
 
 
 These are the settings I used for the `AudioStreamPlayer`. I set it to autoplay so I didn't need to make any input logic to play the sound.
+
 ![image11](https://user-images.githubusercontent.com/8940604/162103380-ba04d1b8-692e-4dc2-abd4-5edd80726ca8.png)
 
 ## Play the sound and it should work automatically!
+Here is the subtitle with the default theme (Which uses a CC0 font made by Kenney) 
+
 ![image12](https://user-images.githubusercontent.com/8940604/162103444-9df7f95a-c927-4040-9b61-67f2ce9ff12e.png)
 
-# Possible Problems
+# Possible Problems/Warnings
 
 If you are using a default AudioStreamPlayer or a 2D/3D variant, it is likely that the Subtitles are running in "Process Mode" instead of "Event-Driven". More details are shown on the [Comparison Page](). But simply put, "Event-Driven" has significantly less overhead for SubtitleData nodes that are inactive and is therefore the recommended use. There is a warning in the editor's debugger from every SubtitleData node that detects that it is running in "Process Mode" like so:
 ![image](https://user-images.githubusercontent.com/8940604/162105101-57aa96dd-3b7f-4418-9548-3d806a061a29.png)
