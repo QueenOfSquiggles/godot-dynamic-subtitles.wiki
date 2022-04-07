@@ -13,11 +13,11 @@ Assuming the plugin is installed and enabled, you can simply add a `SubtitleData
 
 ## Subtitle Key Formatting
 
-The subtitle key is intended to be used alongside Godot's built-in [Internationalization System](https://docs.godotengine.org/en/stable/tutorials/i18n/internationalizing_games.html). However, it is simply the text that is passed, unchanged, to the `Label` node used internally. In case of a jam game or if there is no intention for translating the game in the future, the literal text intended to display can be written into the key variable. Keepo wary of ":" because it is a special character used for splitting the string for character names.
+The subtitle key is intended to be used alongside Godot's built-in [Internationalization System](https://docs.godotengine.org/en/stable/tutorials/i18n/internationalizing_games.html). However, it is simply the text that is passed, unchanged, to the `Label` node used internally. In case of a jam game or if there is no intention for translating the game in the future, the literal text intended to display can be written into the key variable. Keep wary of ":" because it is a special character used for splitting the string for character names.
 
 ### Character Names
 
-Optionally, a subtitle can be constructed with a charactcer's name above the subtitle. The format is `character_name:subtitle_key`. 
+Optionally, a subtitle can be constructed with a character's name above the subtitle. The format is `character_name:subtitle_key`. 
 
 
 ## Tool Buttons
