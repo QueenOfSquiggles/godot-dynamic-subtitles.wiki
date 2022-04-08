@@ -8,6 +8,25 @@ You can always download the code from the [Releases Page](https://github.com/Que
 ### Alternative Downloads
 (Sources will be populated here)
 
+# Really fast install & go
+
+If you already have some `AudioStreamPlayer` nodes in existing scene trees, it is super easy to get them all set up for subtitles.
+
+1. Open the scene that contains the `AudioStreamPlayer` nodes that you want subtitles on
+2. Go to Project -> Tools -> "Generate SubtitleData in Scene"
+    * This will add a `SubtitleData` node as a child to all `AudioStreamPlayer` nodes in the scene tree
+3. The subtitle text/id is automatically populated with the name of your `AudioStreamPlayer` node, feel free to go through and change them to whatever you like
+    * If you want to tweak more settings, refer to the [SubtitleData Node](https://github.com/QueenOfSquiggles/godot-dynamic-subtitles/wiki/SubtitleData-Node) page for more information
+4. Go to Project -> Tools -> "Attach Event Scripts in Scene"
+    * This will attach a script to all `AudioStreamPlayer` nodes in your scene tree that do not otherwise have a script attached. These scripts will allow the subtitles to work event-driven which greatly reduces the processing time for inactive subtitles (to roughly 0ms)
+5. Play your `AudioStreamPlayer` nodes as you normally would, and the subtitle with the subtitle text you set should display.
+
+![tool scripts preview](https://user-images.githubusercontent.com/8940604/162343226-780322a6-8c79-4f97-bf31-ec1b2144b9b0.png)
+
+***
+
+# Full procedure with explanations & pictures
+
 ## Overview of Steps
 1. Download zipped archive of the addon
 2. Extract addon folder into the addon folder of your project (Or create one if it doesn't already exist)
@@ -68,7 +87,10 @@ These are the settings I used for the `AudioStreamPlayer`. I set it to autoplay 
 ![image11](https://user-images.githubusercontent.com/8940604/162103380-ba04d1b8-692e-4dc2-abd4-5edd80726ca8.png)
 
 ## Play the sound and it should work automatically!
-Here is the subtitle with the default theme (Which uses a CC0 font made by Kenney) 
+
+The subtitles system will take the `subtitle_key` from the `SubtitleData` node and display on screen using a `Label` node. If you chose to use tool scripts, the `subtitle_key` will automatically be set to whatever the name of the `AudioStreamPlayer` parent node was when the tool was run. Otherwise you can always go and edit it directly.   
+
+Here is the subtitle with the default theme (Which uses a CC0 font made by Kenney)
 
 ![image12](https://user-images.githubusercontent.com/8940604/162103444-9df7f95a-c927-4040-9b61-67f2ce9ff12e.png)
 
