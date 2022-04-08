@@ -6,7 +6,7 @@ I have used this addon in Godot 3.2, 3.3, and 3.4. It doesn't depend on too much
 ## Downloads
 You can always download the code from the [Releases Page](https://github.com/QueenOfSquiggles/godot-dynamic-subtitles/releases). Although there may be alternative options as well
 ### Alternative Downloads
-(Sources will be populated here)
+[GodotExtra](https://godotextra.com/godot-dynamic-subtitles/)
 
 # Really fast install & go
 
